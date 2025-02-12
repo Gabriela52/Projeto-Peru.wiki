@@ -1,4 +1,4 @@
-História da Chicha Morada
+História do Milho Roxo
 
 Consumido desde a antiguidade, o milho roxo é um superalimento peruano que possui uma série de propriedades nutricionais que beneficiam a saúde.
 
